@@ -1,0 +1,24 @@
+# Validation evidence
+
+Prepared on 4 December 2026 from monicahq/chatgpt-plugin commit 9540846.
+
+## Local checks
+
+- Claude Code 2.1.337: `claude plugin validate . --profile directory --strict` passes. The validator detects the remote Monica HTTP server and all four skills.
+- The skills directory passes the component validator (`claude plugin validate skills --strict`); all four SKILL.md frontmatter blocks are also parsed with PyYAML and checked against their directory names.
+- Skill bodies, references and starter templates are retained from the ChatGPT source; OpenAI-specific agent dependency files are excluded.
+- The local ZIP builder checks JSON configuration, component inventory, relative Markdown links, source containment, archive integrity and byte-for-byte correspondence with the packaged source.
+- The current light and dark PNGs are copied from the source package unchanged.
+- Generated ZIPs, operating-system files, caches and credentials are excluded from Git.
+
+The CLI also suggests a marketplace install line when no marketplace is supplied. This repository is a single plugin submitted directly to the directory; it does not declare a marketplace. Local loading and ZIP upload instructions are provided instead.
+
+## Still unverified
+
+- The owner reports an existing working Monica MCP connection in Claude. The agent has not run live authenticated calls during this preparation.
+- Loading and behavioral evaluation of the newly adapted skills in Claude chat, Cowork and Claude Code.
+- Every live tool's titles, annotations and behavior against Anthropic's connector requirements.
+- Directory validation, name availability, security scans, submission, review and publication.
+- Data handling and policy acknowledgements must be completed by the authorised publisher based on actual service practices.
+
+Representative review cases in review-cases.json are not claimed as passed in Claude. The existing ChatGPT recording is not a Claude demonstration.

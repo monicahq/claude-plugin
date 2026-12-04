@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "monica": {
+      "type": "http",
+      "url": "https://my.monicahq.com/mcp"
+    }
+  }
+}

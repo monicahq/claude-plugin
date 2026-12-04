@@ -1,0 +1,25 @@
+{
+  "name": "monica",
+  "displayName": "Monica",
+  "version": "0.1.0",
+  "description": "Store, find and manage personal knowledge, relationships and belongings in Monica through conversation.",
+  "author": {
+    "name": "Monica",
+    "email": "support@monicahq.com",
+    "url": "https://monicahq.com/"
+  },
+  "homepage": "https://monicahq.com/",
+  "repository": "https://github.com/monicahq/claude-plugin",
+  "license": "AGPL-3.0-or-later",
+  "keywords": [
+    "monica",
+    "personal-data",
+    "personal-brain",
+    "knowledge",
+    "relationships",
+    "possessions",
+    "templates",
+    "reminders"
+  ],
+  "privacyPolicyUrl": "https://monicahq.com/en/privacy/"
+}
