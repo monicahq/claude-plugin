@@ -24,4 +24,4 @@ Terms: https://monicahq.com/en/terms/
 
 Documentation: this repository's public README explains setup and usage. Use https://github.com/monicahq/claude-plugin#readme unless a dedicated Monica help page is published.
 
-Use the current light or dark icon in assets when the portal requests artwork. Confirm available categories and choose the closest supported ones in the form. The portal's exact requirements take precedence over this draft.
+Use .claude-plugin/icon.png for the directory icon; assets/icon-dark.png is the dark variant. Confirm available categories and choose the closest supported ones in the form. The portal's exact requirements take precedence over this draft.

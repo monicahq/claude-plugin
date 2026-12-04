@@ -1,6 +1,6 @@
 # Monica for Claude
 
-![Monica](assets/icon.png)
+![Monica](.claude-plugin/icon.png)
 
 Monica helps you keep your personal knowledge, relationships and belongings in a service you control. This plugin pairs four guided workflows with the hosted [Monica](https://monicahq.com/) MCP connector, so you can find, organise and update your information through conversation with Claude.
 
@@ -32,9 +32,9 @@ Disconnect the connector in Claude to stop using it there; access can also be re
 - `.claude-plugin/plugin.json`: Claude manifest and publisher metadata.
 - `.mcp.json`: the single remote Monica MCP connection.
 - `skills/`: four workflows, references and Markdown starter templates.
-- `assets/`: current light and dark Monica icons.
+- `.claude-plugin/icon.png`: current Monica directory icon.
+- `assets/`: dark Monica icon.
 - `docs/`: submission guidance, listing draft, review cases and validation evidence.
-- `build.py`: optional local ZIP builder for testing uploads.
 
 This package is adapted from [monicahq/chatgpt-plugin](https://github.com/monicahq/chatgpt-plugin). The workflow content is reused; OpenAI manifests, review extensions and `agents/openai.yaml` dependency files are not included. Keep shared workflow changes aligned between the two repositories.
 
@@ -53,15 +53,16 @@ The CLI checks do not replace the directory's validation, security review or beh
 
 ## Generate a ZIP for a private test upload
 
-The directory submission uses this GitHub repository, not a ZIP. To test a private upload in Claude, Python 3.10 or newer can generate an archive without dependencies:
+The directory submission uses this GitHub repository, not a ZIP. To test a private upload in Claude, generate an archive of the committed source with Git, from the repository root:
 
 ```sh
-python3 build.py
+mkdir -p dist
+git archive --format=zip --output=dist/monica-0.1.0-claude.zip HEAD
 ```
 
-For the current version, this writes `dist/monica-0.1.0-claude.zip`. ZIP files and `dist/` are ignored by Git. The archive places `.claude-plugin/plugin.json`, `.mcp.json`, skills, icons, documentation and this README at its root. Build scripts and `.git/` are excluded. Rebuild after changing package files.
+For the current version, this writes `dist/monica-0.1.0-claude.zip`. ZIP files and `dist/` are ignored by Git. The archive contains the files tracked in the current commit, including `.claude-plugin/plugin.json`, `.mcp.json`, skills, icons, documentation and this README at its root. `.git/` and ignored local files are excluded. Commit package changes before regenerating it; adjust the filename when the manifest version changes.
 
-On claude.ai, open your plugins and choose **Add > Upload plugin**, then select the generated archive. Open the installed plugin, connect Monica and verify all four skills are available. Nothing is uploaded or published by the build script.
+On claude.ai, open your plugins and choose **Add > Upload plugin**, then select the generated archive. Open the installed plugin, connect Monica and verify all four skills are available. These commands do not upload or publish anything.
 
 ## Submit to the directory
 

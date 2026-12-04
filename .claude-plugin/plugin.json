@@ -21,5 +21,6 @@
     "templates",
     "reminders"
   ],
-  "privacyPolicyUrl": "https://monicahq.com/en/privacy/"
+  "privacyPolicyUrl": "https://monicahq.com/en/privacy/",
+  "icon": "./.claude-plugin/icon.png"
 }

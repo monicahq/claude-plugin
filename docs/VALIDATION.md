@@ -7,7 +7,7 @@ Prepared on 4 December 2026 from monicahq/chatgpt-plugin commit 9540846.
 - Claude Code 2.1.337: `claude plugin validate . --profile directory --strict` passes. The validator detects the remote Monica HTTP server and all four skills.
 - The skills directory passes the component validator (`claude plugin validate skills --strict`); all four SKILL.md frontmatter blocks are also parsed with PyYAML and checked against their directory names.
 - Skill bodies, references and starter templates are retained from the ChatGPT source; OpenAI-specific agent dependency files are excluded.
-- The local ZIP builder checks JSON configuration, component inventory, relative Markdown links, source containment, archive integrity and byte-for-byte correspondence with the packaged source.
+- Generate a test ZIP from the committed source with git archive as documented in the README. No build script is shipped in the plugin.
 - The current light and dark PNGs are copied from the source package unchanged.
 - Generated ZIPs, operating-system files, caches and credentials are excluded from Git.
 
@@ -22,3 +22,13 @@ The CLI also suggests a marketplace install line when no marketplace is supplied
 - Data handling and policy acknowledgements must be completed by the authorised publisher based on actual service practices.
 
 Representative review cases in review-cases.json are not claimed as passed in Claude. The existing ChatGPT recording is not a Claude demonstration.
+
+## Portal feedback correction, 4 December 2026
+
+The portal blocked build.py because scripts are accepted only from Verified
+organisations. Removed the script rather than renaming or disguising it. The
+README now uses git archive for optional test packaging. Moved the light icon
+to .claude-plugin/icon.png and declared its path in the manifest. Retained
+privacyPolicyUrl: the portal explicitly states that it reads this field for
+the listing and that the Claude Code warning needs no action. Re-validation
+of the corrected commit in the portal remains required.
