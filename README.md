@@ -32,7 +32,7 @@ Disconnect the connector in Claude to stop using it there; access can also be re
 - `.claude-plugin/plugin.json`: Claude manifest and publisher metadata.
 - `.mcp.json`: the single remote Monica MCP connection.
 - `skills/`: four workflows, references and Markdown starter templates.
-- `.claude-plugin/icon.png`: current Monica directory icon.
+- The directory icon is displayed at the top of this README.
 - `assets/`: dark Monica icon.
 - `docs/`: submission guidance, listing draft, review cases and validation evidence.
 

@@ -24,4 +24,4 @@ Terms: https://monicahq.com/en/terms/
 
 Documentation: this repository's public README explains setup and usage. Use https://github.com/monicahq/claude-plugin#readme unless a dedicated Monica help page is published.
 
-Use .claude-plugin/icon.png for the directory icon; assets/icon-dark.png is the dark variant. Confirm available categories and choose the closest supported ones in the form. The portal's exact requirements take precedence over this draft.
+Use the Monica directory icon shown in the README; the dark variant is retained in the artwork folder. Confirm available categories and choose the closest supported ones in the form. The portal's exact requirements take precedence over this draft.

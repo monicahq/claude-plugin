@@ -28,7 +28,13 @@ Representative review cases in review-cases.json are not claimed as passed in Cl
 The portal blocked build.py because scripts are accepted only from Verified
 organisations. Removed the script rather than renaming or disguising it. The
 README now uses git archive for optional test packaging. Moved the light icon
-to .claude-plugin/icon.png and declared its path in the manifest. Retained
+to the directory’s recommended location and declared its path in the manifest. Retained
 privacyPolicyUrl: the portal explicitly states that it reads this field for
 the listing and that the Claude Code warning needs no action. Re-validation
 of the corrected commit in the portal remains required.
+
+The next portal run flagged an image reference in README.md. Removed the
+inline-code reference to the image filename, retaining only Markdown image
+syntax for displaying it. The plugin does not execute image files. Both
+manifest warnings explicitly say no action is needed and are retained for
+the listing. The corrected commit still requires portal re-validation.
