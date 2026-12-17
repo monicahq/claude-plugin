@@ -1,7 +1,5 @@
 # Monica for Claude
 
-![Monica](.claude-plugin/icon.png)
-
 Monica helps you keep your personal knowledge, relationships and belongings in a service you control. This plugin pairs four guided workflows with the hosted [Monica](https://monicahq.com/) MCP connector, so you can find, organise and update your information through conversation with Claude.
 
 Maintained by Monica. This repository contains the Claude package source; a public repository does not imply approval or publication in Anthropic's directory.
@@ -32,8 +30,6 @@ Disconnect the connector in Claude to stop using it there; access can also be re
 - `.claude-plugin/plugin.json`: Claude manifest and publisher metadata.
 - `.mcp.json`: the single remote Monica MCP connection.
 - `skills/`: four workflows, references and Markdown starter templates.
-- The directory icon is displayed at the top of this README.
-- `assets/`: dark Monica icon.
 - `docs/`: submission guidance, listing draft, review cases and validation evidence.
 
 This package is adapted from [monicahq/chatgpt-plugin](https://github.com/monicahq/chatgpt-plugin). The workflow content is reused; OpenAI manifests, review extensions and `agents/openai.yaml` dependency files are not included. Keep shared workflow changes aligned between the two repositories.
@@ -60,7 +56,7 @@ mkdir -p dist
 git archive --format=zip --output=dist/monica-0.1.0-claude.zip HEAD
 ```
 
-For the current version, this writes `dist/monica-0.1.0-claude.zip`. ZIP files and `dist/` are ignored by Git. The archive contains the files tracked in the current commit, including `.claude-plugin/plugin.json`, `.mcp.json`, skills, icons, documentation and this README at its root. `.git/` and ignored local files are excluded. Commit package changes before regenerating it; adjust the filename when the manifest version changes.
+For the current version, this writes `dist/monica-0.1.0-claude.zip`. ZIP files and `dist/` are ignored by Git. The archive contains the files tracked in the current commit, including `.claude-plugin/plugin.json`, `.mcp.json`, skills, documentation and this README at its root. `.git/` and ignored local files are excluded. Commit package changes before regenerating it; adjust the filename when the manifest version changes.
 
 On claude.ai, open your plugins and choose **Add > Upload plugin**, then select the generated archive. Open the installed plugin, connect Monica and verify all four skills are available. These commands do not upload or publish anything.
 
