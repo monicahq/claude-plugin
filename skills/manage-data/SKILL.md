@@ -5,13 +5,12 @@ description: "Use for routine retrieval and changes to Monica records, one-off n
 
 # Manage Monica data
 
-Use the connected Monica MCP server to carry out the user's request. This
-plugin connects to `https://my.monicahq.com/mcp`.
+Use the connected Monica MCP server to carry out the user's request.
 
 When creating or enriching contacts whose context includes other people, use
 the packaged `manage-relationships` skill for identity resolution, partial
 contacts and relationship decisions. A simple record request does not authorize
-inventing a family or creating unmentioned links.
+inventing a family or creating unmentioned relationships.
 
 For designing or adapting a reusable layout, use the packaged `design-templates`
 skill. Filling an existing record is different from changing its template.
@@ -45,7 +44,7 @@ structure or rewriting existing identity, voice or project pages.
 - For a partial update, send the requested changes and required identifiers.
   Omit unrelated fields; passing null can erase existing information.
 - Knowledge notes are standalone records in a vault. Do not claim they are
-  linked to a contact or possession. Use `list-knowledge` and
+  attached to a contact or possession. Use `list-knowledge` and
   `get-knowledge-note` to find and read existing notes.
 - For reminders, resolve the person and the date, local time, cadence and
   timezone. Interpret relative dates in the user's stated or known account
@@ -67,5 +66,5 @@ structure or rewriting existing identity, voice or project pages.
   not a way to message personal contacts.
 - Respond in the user's language. Say what was found, saved or unavailable,
   naming the relevant vault or person when useful.
-- For assistance, use `https://monicahq.com/en/support/`. To revoke access,
+- For assistance, direct the user to Monica support. To revoke access,
   direct the user to connected assistants in Monica's security settings.

@@ -38,7 +38,7 @@ love is that we can pick up a conversation after months apart.”
 Preserve the shared memory and what the user values about the friendship.
 If they want to elaborate, invite a story or an example without inventing a
 name, relationship duration or explanation of their attachment style. Keep
-the narrative in the portrait; structured identities and links are a separate
+the narrative in the portrait; structured identities and relationships are a separate
 requested operation.
 
 ## Tastes can change
