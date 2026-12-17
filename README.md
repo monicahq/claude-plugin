@@ -25,6 +25,19 @@ The plugin manages data: it does not buy goods, process payments, transfer money
 
 Disconnect the connector in Claude to stop using it there. You can also revoke Claude's access from your Monica account.
 
+## What the Monica tools can do
+
+The Monica MCP server exposes tools that read and change your account. In plain words, besides reading and creating records, they can:
+
+- **Delete**: contacts (one or several at once), relationships, reminders, keep-in-touch rhythms, groups and group notes, life events, Knowledge notes, folders and lists, possessions and their records (loans, valuations, transactions, insurance, maintenance, tags), custom record types, templates, value lists and locations. Most deletions are permanent: Claude cannot bring back a deleted contact or possession, and emptying the trash or deleting a trash item cannot be undone. Each change is written to your account log.
+- **Publish**: a new version of a template, which changes the layout of records that use it.
+- **Send**: for administrators of the Monica service only, replies to support requests, emailed to the user who asked. For everyone: a support request or a message to Monica's support team (a person reads it and replies by email); a testimonial about Monica, published on monicahq.com only with your explicit consent and after review; and a short problem report about a tool that failed (see below).
+- **Change membership**: add or remove contacts from a group in your vault. This changes how your records are organised, not who can access your account.
+
+The tools do not pay, send email or SMS to your contacts, or grant other people access to your account.
+
+**Problem reports.** When a Monica tool fails or is missing, Claude may offer to send a short report to Monica's administrators with `submit-feedback`. It is sent only if you agree. The report names the tool and describes the error; it does not contain your conversation, its history or a summary of it, and names, dates and other details from your vault are replaced by placeholders.
+
 ## Support and legal
 
 - [Website](https://monicahq.com/)
